@@ -1,0 +1,15 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+.env*
+broadcast/*/dry-run
+cache/
+*.key
+*.pem
+keystore/
+supabase/
+node_modules/
+.DS_Store
+out/
+brandkit/vendor/
+brandkit/.track*.json
+brandkit/.serve.log
+brandkit/assets/coin-dark*.mp4
